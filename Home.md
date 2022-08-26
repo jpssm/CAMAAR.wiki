@@ -4,7 +4,7 @@
 
 ## Objetivos do projeto:
 * Realizar o envio de um email para cada aluno importado do SIGAA, contendo um link para a página de cadastro de senha, caso já não possua
-* 
+* Permitir a validação do aluno a partir do e-mail
 * 
 * 
 
@@ -18,5 +18,5 @@
 ### Developers:
 * João Maurício Nunes Carneiro - 17/0013821
 * João Pedro - 
-* João Vitor - 
+* João Vitor Abadio Siqueira - 18/0123394
 * Bruno Xavier - 
