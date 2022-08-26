@@ -1,7 +1,11 @@
 # CAMAAR Grupo do João (Issue #9)
+
 ## Grupo responsável pela parte de "Cadastrar usuários do sistema"
+
 ## Objetivos do projeto:
 * Realizar o envio de um email para cada aluno importado do SIGAA, contendo um link para a página de cadastro de senha, caso já não possua
+* 
+* 
 * 
 
 ## Roles:
