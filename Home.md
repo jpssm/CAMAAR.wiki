@@ -9,13 +9,13 @@
 * 
 
 ## Roles:
-# Scrum Master:
+### Scrum Master:
 * 
 
-# Product Owner:
+### Product Owner:
 * 
 
-# Developers:
+### Developers:
 * João Maurício Nunes Carneiro - 17/0013821
 * João Pedro - 
 * João Vitor - 
